@@ -89,4 +89,4 @@ para mantener la preferencia del usuario.
 
 ## Autor
 
-Nombre del estudiante lugar, se escucha el evento `click` directamente en la lista padre (`#expense-list`) y se detecta si la interacción proviene de una clase `.btn-delete`.
+Joao España
